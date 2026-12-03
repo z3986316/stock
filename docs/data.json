@@ -1,16 +1,12 @@
 {
-  "generated_at": "2026-12-02 13:28 KST",
+  "generated_at": "2026-12-03 18:02 KST",
   "tickers": [
     {
       "ticker": "360750",
       "name": "TIGER 미국S&P500",
-      "latest_date": "2026-12-02",
-      "latest_price": 24285,
+      "latest_date": "2026-12-03",
+      "latest_price": 24240,
       "history": [
-        {
-          "date": "2025-11-21",
-          "close": 23767
-        },
         {
           "date": "2025-11-24",
           "close": 24088
@@ -1013,76 +1009,72 @@
         },
         {
           "date": "2026-12-02",
-          "close": 24285
+          "close": 24270
+        },
+        {
+          "date": "2026-12-03",
+          "close": 24240
         }
       ],
       "past": [
         {
           "label": "1년전",
-          "date": "2025-12-02",
-          "date_short": "12/2 화",
-          "close": 24573,
+          "date": "2025-12-03",
+          "date_short": "12/3 수",
+          "close": 24708,
           "prev": null
         },
         {
           "label": "6개월전",
-          "date": "2026-06-02",
-          "date_short": "6/2 화",
-          "close": 28383,
+          "date": "2026-06-04",
+          "date_short": "6/4 목",
+          "close": 28463,
           "prev": null
         },
         {
           "label": "1달전",
-          "date": "2026-11-02",
-          "date_short": "11/2 월",
-          "close": 25355,
+          "date": "2026-11-03",
+          "date_short": "11/3 화",
+          "close": 25010,
           "prev": null
         },
         {
           "label": "7일전",
-          "date": "2026-11-23",
-          "date_short": "11/23 월",
-          "close": 23585,
-          "prev": null
-        },
-        {
-          "label": "6일전",
           "date": "2026-11-24",
           "date_short": "11/24 화",
           "close": 24140,
           "prev": null
         },
         {
-          "label": "5일전",
+          "label": "6일전",
           "date": "2026-11-25",
           "date_short": "11/25 수",
           "close": 23805,
           "prev": null
         },
         {
-          "label": "4일전",
+          "label": "5일전",
           "date": "2026-11-26",
           "date_short": "11/26 목",
           "close": 24010,
           "prev": null
         },
         {
-          "label": "3일전",
+          "label": "4일전",
           "date": "2026-11-27",
           "date_short": "11/27 금",
           "close": 24265,
           "prev": null
         },
         {
-          "label": "2일전",
+          "label": "3일전",
           "date": "2026-11-30",
           "date_short": "11/30 월",
           "close": 24185,
-          "prev": 24265,
-          "change_pct": -0.329692973418504
+          "prev": null
         },
         {
-          "label": "1일전",
+          "label": "2일전",
           "date": "2026-12-01",
           "date_short": "12/1 화",
           "close": 24130,
@@ -1090,168 +1082,172 @@
           "change_pct": -0.22741368616911306
         },
         {
-          "label": "오늘",
+          "label": "1일전",
           "date": "2026-12-02",
           "date_short": "12/2 수",
-          "close": 24285,
+          "close": 24270,
           "prev": 24130,
-          "change_pct": 0.64235391628678
+          "change_pct": 0.5801906340654787
+        },
+        {
+          "label": "오늘",
+          "date": "2026-12-03",
+          "date_short": "12/3 목",
+          "close": 24240,
+          "prev": 24270,
+          "change_pct": -0.12360939431396785
         }
       ],
       "forecast": [
         {
           "label": "1일후",
-          "date": "2026-12-03",
-          "date_short": "12/3 목",
+          "date": "2026-12-04",
+          "date_short": "12/4 금",
           "horizon_days": 1,
-          "low": 23808,
-          "high": 24716,
-          "center": 24258,
-          "low_pct": -1.9638144382024985,
-          "high_pct": 1.7753102821119107,
-          "center_pct": -0.11174641417219351
+          "low": 23766,
+          "high": 24670,
+          "center": 24214,
+          "low_pct": -1.9567868032209685,
+          "high_pct": 1.775915266432436,
+          "center_pct": -0.10786938520055574
         },
         {
           "label": "2일후",
-          "date": "2026-12-04",
-          "date_short": "12/4 금",
+          "date": "2026-12-07",
+          "date_short": "12/7 월",
           "horizon_days": 2,
-          "low": 23598,
-          "high": 24881,
-          "center": 24231,
-          "low_pct": -2.829577452073044,
-          "high_pct": 2.4527427282379155,
-          "center_pct": -0.22336795573359167
+          "low": 23557,
+          "high": 24835,
+          "center": 24188,
+          "low_pct": -2.8175169740563324,
+          "high_pct": 2.455933420582948,
+          "center_pct": -0.21562241235848043
         },
         {
           "label": "3일후",
-          "date": "2026-12-07",
-          "date_short": "12/7 월",
+          "date": "2026-12-08",
+          "date_short": "12/8 화",
           "horizon_days": 3,
-          "low": 23432,
-          "high": 25001,
-          "center": 24204,
-          "low_pct": -3.513817111368636,
-          "high_pct": 2.948825253359022,
-          "center_pct": -0.3348647642248375
+          "low": 23392,
+          "high": 24956,
+          "center": 24162,
+          "low_pct": -3.4970879639199466,
+          "high_pct": 2.9549517780623145,
+          "center_pct": -0.32325920698845534
         },
         {
           "label": "7일후",
-          "date": "2026-12-11",
-          "date_short": "12/11 금",
+          "date": "2026-12-14",
+          "date_short": "12/14 월",
           "horizon_days": 7,
-          "low": 22932,
-          "high": 25319,
-          "center": 24096,
-          "low_pct": -5.572990745668243,
-          "high_pct": 4.25710159574237,
-          "center_pct": -0.779607452847817
+          "low": 22897,
+          "high": 25277,
+          "center": 24058,
+          "low_pct": -5.539118184731963,
+          "high_pct": 4.276362600114808,
+          "center_pct": -0.7526465657875564
         },
         {
           "label": "1달후",
-          "date": "2027-01-01",
-          "date_short": "1/1 금",
+          "date": "2027-01-04",
+          "date_short": "1/4 월",
           "horizon_days": 22,
-          "low": 21704,
-          "high": 25869,
-          "center": 23695,
-          "low_pct": -10.629646984731107,
-          "high_pct": 6.522417063103064,
-          "center_pct": -2.429789295250458
+          "low": 21685,
+          "high": 25839,
+          "center": 23671,
+          "low_pct": -10.539511646078664,
+          "high_pct": 6.596978643323226,
+          "center_pct": -2.3464400726516335
         },
         {
           "label": "6개월후",
-          "date": "2027-06-02",
-          "date_short": "6/2 수",
+          "date": "2027-06-03",
+          "date_short": "6/3 목",
           "horizon_days": 130,
-          "low": 16964,
-          "high": 25995,
-          "center": 21000,
-          "low_pct": -30.144438508680732,
-          "high_pct": 7.040528810275864,
-          "center_pct": -13.528176598561565
+          "low": 17025,
+          "high": 26068,
+          "center": 21067,
+          "low_pct": -29.764762688432096,
+          "high_pct": 7.541675878893381,
+          "center_pct": -13.090765011779123
         },
         {
           "label": "1년후",
-          "date": "2027-12-02",
-          "date_short": "12/2 목",
+          "date": "2027-12-03",
+          "date_short": "12/3 금",
           "horizon_days": 261,
-          "low": 13406,
-          "high": 24542,
-          "center": 18139,
-          "low_pct": -44.79841425637796,
-          "high_pct": 1.0591763143287916,
-          "center_pct": -25.30979457455455
+          "low": 13524,
+          "high": 24733,
+          "center": 18289,
+          "low_pct": -44.20675201789683,
+          "high_pct": 2.033930507774136,
+          "center_pct": -24.549324804817523
         }
       ],
       "observations": [
-        "추세: 혼조 (MA5 24,175원 / MA20 24,474원 / MA60 25,245원)",
-        "52주 최고 28,736원 대비 🔵 -15.49%, 최저 23,585원 대비 🔴 +2.97%",
-        "연율 변동성 15.2% (중간) - 장기 예상(1달 이상) 범위는 폭이 매우 넓어 참고용",
-        "최근 120일 평균 추세 연율 🔵 -28.2% - 미래 중심값은 이 추세 연장 가정"
+        "추세: 혼조 (MA5 24,218원 / MA20 24,408원 / MA60 25,217원)",
+        "52주 최고 28,736원 대비 🔵 -15.65%, 최저 23,585원 대비 🔴 +2.78%",
+        "연율 변동성 15.1% (중간) - 장기 예상(1달 이상) 범위는 폭이 매우 넓어 참고용",
+        "최근 120일 평균 추세 연율 🔵 -27.2% - 미래 중심값은 이 추세 연장 가정"
       ],
       "realtime": null,
       "news": [
         {
-          "at": "12-02 04:17",
-          "kw": "버크셔해서웨이",
-          "title": "버핏 \"재정적자 5분내 해결하려면 국회의원들을…\" - 조선일보",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNHBIaFBRVi1MbFZwczZJUEthQ3RwQy1iNFJhSXc3RFA1dkRQS1ZZMlYwTlpGNE5NdlJWSzg2OVpJcE9PUTBuVTlacFRHc1FKZm02WHpyMVZndkMxT2FhTWJtX0NPM201YjFhYXNDMUp1aHpEQ1pNRHVRUDJTZ044eTBZV3RGd21xaG5YMy1n?oc=5"
+          "at": "12-03 08:46",
+          "kw": "종전",
+          "title": "공공기관 이전부지 LH 통합매입 추진…수도권 과밀 완화·공공주택 공급 확대 - 에너지데일리",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBSYncwbEphTGVQd1dwUWxQMGlkYVdEZDVlUW1iVGg0Z1I4RHVYY21xYzVPQWhTeXVlY1JvY19TTHpVTGdyQ1hCRUt6OEdNUW5zdW11SGw3a0hSWnlJblVrQjdGODNoUV90S0ptWkduVGZVdw?oc=5"
         },
         {
-          "at": "12-02 04:17",
+          "at": "12-03 08:39",
+          "kw": "테슬라",
+          "title": "테슬라, 차량용 AI4.5 개발 중단…AI5·AI6 저전력 검토 - 뉴시스",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBRU2xWVWpMbGJJejVQWlpoMFlkTTBpWkV5WU1BcmI1d0JPVjJwUWtzUnBtVlFGU0NiT1VCb2lyVE5GdG5RakZhN3ZlcGV4VDVYbEJ3MTF1MVVCa1RwbkdMQdIBeEFVX3lxTE9URnZKcDZYdVR3SGo0WUcwaVVBQkJMeTJ0N3A1Q3FUOFZQUDJva2hvYkhJaTBLb1dXYVdMejVZNUc2UGFyYlFZVnpkNWdnOUdQNGdTTXVlSEZ3SnAzN2FPOV9HcHBkT0ZIclA0VXdNUjFnT2JrcHd1Yg?oc=5"
+        },
+        {
+          "at": "12-03 08:35",
           "kw": "넷플릭스",
-          "title": "넷플릭스 \"K-콘텐츠 이어 K-브랜드와 함께\"…광고 협력 확대 (종합) - 머니투데이",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9nb25ObUJPX1ZNZWpnUk9RNjhjeGZiYWFaOU9iWXVXaGxmWEJiWUZNbGF2TXp3YS1hYVJfOGFoY0s1aVNudGtMeEhlc2JYcEVEdWl6QTh0QnhoMmFNSndkOTh1cTh0T1XSAWxBVV95cUxPSVg4Z20xM2ZFVXBxMEpCQ09jQ2J3XzBUZkZOVFowampfSjZtU2NQYXltVHBtZEFoZzZrYURBTm1sRENRNFoxYTNXZVBNSXRrM3ZMNml4dEx0MVBfX1pTSXpxSFlMOWxDM0Z2NXI?oc=5"
+          "title": "넷플릭스, 12월 영화 라인업 공개…'호프'·'경주기행' 등 4편 - 뉴스핌",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA3dzctaGc2QzdLd0tlX2VQRDRSTGVMWHltLVVsZHJyU1BnR1FEdzZOZDE3OHlVU0R5MkgyVHNtaldhSjVsN0pzdHY1T2ZmYWlGNmRRZGU2SEJORDlG?oc=5"
         },
         {
-          "at": "12-02 04:02",
-          "kw": "연준",
-          "title": "\"연준 워시 의장, 2011년 유럽의 큰 실수 답습 말라\" - 연합인포맥스",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ZWmhtMnhxcTlzSjV5Vmh6UU4yMnZXV3pwcW5TZUI5R3lQMjU5eEhySWJkYzczTlJlOTdVTDB1RUE0bVBaMTBQMWdCOW5VSkc1eFliMkU0d2lrRlZ1NlBTWEZNVWoyNjRiNjk2T2NBN0g?oc=5"
+          "at": "12-03 08:34",
+          "kw": "JP모건",
+          "title": "JP모건·골드만삭스운용 … \"내년 투자 키워드는 분산\" - 매일경제 마켓",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1sNjZmeFRjTExOb2xPT0N1bVlTeTVERGwxcno2bE5RUkMtNmpFeEtUbzVKd3I0cEltenZ1THhkcGlLbk5zbk83dlphNzJ2UnpHekE?oc=5"
         },
         {
-          "at": "12-02 04:00",
-          "kw": "미국 고용",
-          "title": "일자리는 늘었는데 채용은 줄었다…美 고용시장 엇갈린 신호 - 뉴스워커",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ESnhCdnFYWlRTRWp0YnItYTZBZk5ucWVidjgzN3NzN1dDNFpPMzV0YmM5aXA0X3RyT3hwU3JwWHRCSWVuTFU1SmRrcWhGNXlqVVpfRkpJaU1EN0pDOFJRaUpaTWtyX0ZiRHRmOEllYUTSAXRBVV95cUxNdl9DWFU2cEhheFR6U29GN3lGRTFGT2ZyZDdJMjZxUGpubC0yUHpKbHlJOTJuTFJwbUJiNEt1TUJ1SmtSSTg0QVNqR2dfai03UUVEaVVtVlI3R244elhYenRCWHJPV096QV9jX0VoSlZ5Y2pJdw?oc=5"
+          "at": "12-03 08:09",
+          "kw": "S&P 500",
+          "title": "씨티 \"S&P 500 내년 목표 8,300…연준 내년 하반기 완화\" - 연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE56ZXpJZ1ZQSGY4THh0TnNldXp2TC1ndHJVOWw3RG9fcW1nZUd2MkFfNTdZdGdqS08wWDRkZmtGMjAzYnoybVRkWGNqRURCZWJwcHRkT29RcTZTY3V3S0RLbjkwNEVmcUt6c1JHbWJCOWc?oc=5"
         },
         {
-          "at": "12-02 03:45",
-          "kw": "엑슨모빌",
-          "title": "[미국 특징주] 엑슨모빌, 내년 생산량 10% 확대…하루 500만배럴 - 뉴스핌",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9UX1luOEVXTWpzQTk2aDJpQ1k2X1NnVFh5MUxpZm1tcmowQXQzMF9jczVyYVE5REhYTUhvcVR3UDFTUDRrMnc2VlNFXzlIaVZPLWVHVWZjQ1BweEdu?oc=5"
+          "at": "12-03 08:02",
+          "kw": "유나이티드헬스",
+          "title": "Raymond James, 유나이티드헬스그룹 투자의견 ‘강력 매수’로 상향 - Investing.com 한국어",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBFRXp1NkhsY015Znh3dWJiR2FIaWNTOU9XcmdZR0RyWm5uOTVfcjlqZGJFWkRqcHpRdXkzd2NRLUNraklpRTlDZTZNSmx0cnZwNUlOT01TeWMzSWpYRGlmcDY5NmdrQVZOdjhYTEVTdlE4R1BB?oc=5"
         },
         {
-          "at": "12-02 03:39",
-          "kw": "아마존",
-          "title": "[미국 특징주] 블랙스톤, 아마존 데이터센터 인수 자금 CMBS로 조달 - 뉴스핌",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBkeTAxRURUNFF6Q0JXUVh3R3hXWnFxaUl3N3dCQmlBUVlMaU1UWmU3OFNZWnJPUDI0Wi1xWko4LUVKNlV0ZVAzRGN4d211cklHWjl1VVBIS1hiTWoz?oc=5"
+          "at": "12-03 07:51",
+          "kw": "테슬라",
+          "title": "테슬라, 핸들 없는 '사이버캡'으로 구글·아마존과 로보택시 '맞짱' - 마켓인",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBjTVd6THBQSDhNeGpBQ3VBb2M5RWZhNC1CcEpvQ0pEY1NmczJWNmpYbEt6UTVuWUdvQU05V1hUYkpTeG45dzdKX1RobGd2bUtweXhYd0t4ZVlRamJrb3hpMUlkUTNZczNVdDlhNVZUaS1FZFk?oc=5"
         },
         {
-          "at": "12-02 03:15",
-          "kw": "넷플릭스",
-          "title": "[현장] 2억5000만 시청자 등에 업은 넷플릭스…광고형 요금제 15개국 추가 - 데일리안",
-          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOYTJrTXYwNmhhb0I0ZHNnVUh2ZWVXUDZfSF9ta296MFRoRFl2bHFXU0RfSllLNVdac1YzdndJaXRGVzlnbFVuVVZ6TlNsVUNqUlMtU2Vkckw2dk0zYUZFTUhBX2lBM0dtT3VyQlBHZXRNR01xU2dpZUo5azBFaHVYUkpKQU8wdXV0TkpxNzE5U0ZjMHNSQ0lRWlBGc0xKeTJuX3dTSkpyUzZKQUFySmFMT3dmWUxfZ0V0cUNTMXpBMW5RUVlXT2V5amNSSWc1RThRRTVOMWo5TzlvcjZkM2pyYWRB?oc=5"
-        },
-        {
-          "at": "12-02 03:00",
-          "kw": "월마트",
-          "title": "월마트, 화요일 주가 2% 하락한 이유는? - Benzinga",
-          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPS0d1UFFRSFA5d2VTUDZIeWYwbFFRN2FTNnpOMnNJRERuT0F5dU4yREUyNURhTC1kdGFxSFY5alhKVk9KeGdLOTRwRGt2N2RDdzNoblZmRWtUYkRwTW5ZeXJwclZaVGlXWE02ZWtDSHdkdjVaX3pYWlpLdl9JNS1YejNXdWlfazlWd3RPeU5UMFRHWEtycjFFM3NmVWU5LURvelUwZy1ISnFWUVY4Vng1R0c0a1FDTjdza2FKa3B5dkxhN3ppVm4yVTVsbnJ0aTBnZHRzWFh2UnJ4MlJaVUd4MFptSkt2N3h1SDllSGk5dnYwbGo4TWRkaWlTX0dvOHBISGpkbw?oc=5"
+          "at": "12-03 07:40",
+          "kw": "환율",
+          "title": "원/달러 환율 장중 1,318원대‥2년 2개월 만에 최저 - MBC 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA2VnQ2eFFLRVo4UGlBTllnLW81ZmxkVmFYZS1ldmVSOUVMTDV1LVhTdzZ1aGVjM1lQS0N1ZG9sRkFGUnc1VjJ1cHlncmRXUF82OFZPT2hLNG9YTzZncEltVHVEelBQRF91bWNXbFJPYkVYTVJs0gF0QVVfeXFMTXNhOGh3ZndpeWpQcmltZGFKMktCWXNfWU0za2N2SWhxSEpOR3ZMUTd2UWVIbnVFNkQxSHltSlJ0VzZ3VVExTUFuemRTQmpqS1RtSU8xNjQ5ZkFFVWw3VTRDRFh6dW0zc3BnRDdRMW8tNmRpeHc?oc=5"
         }
       ]
     },
     {
       "ticker": "133690",
       "name": "TIGER 미국나스닥100",
-      "latest_date": "2026-12-02",
-      "latest_price": 160245,
+      "latest_date": "2026-12-03",
+      "latest_price": 160615,
       "history": [
-        {
-          "date": "2025-11-21",
-          "close": 156585
-        },
         {
           "date": "2025-11-24",
           "close": 158992
@@ -2254,76 +2250,72 @@
         },
         {
           "date": "2026-12-02",
-          "close": 160245
+          "close": 159990
+        },
+        {
+          "date": "2026-12-03",
+          "close": 160615
         }
       ],
       "past": [
         {
           "label": "1년전",
-          "date": "2025-12-02",
-          "date_short": "12/2 화",
-          "close": 163820,
+          "date": "2025-12-03",
+          "date_short": "12/3 수",
+          "close": 165804,
           "prev": null
         },
         {
           "label": "6개월전",
-          "date": "2026-06-02",
-          "date_short": "6/2 화",
-          "close": 203796,
+          "date": "2026-06-04",
+          "date_short": "6/4 목",
+          "close": 205686,
           "prev": null
         },
         {
           "label": "1달전",
-          "date": "2026-11-02",
-          "date_short": "11/2 월",
-          "close": 170205,
+          "date": "2026-11-03",
+          "date_short": "11/3 화",
+          "close": 165885,
           "prev": null
         },
         {
           "label": "7일전",
-          "date": "2026-11-23",
-          "date_short": "11/23 월",
-          "close": 153575,
-          "prev": null
-        },
-        {
-          "label": "6일전",
           "date": "2026-11-24",
           "date_short": "11/24 화",
           "close": 159145,
           "prev": null
         },
         {
-          "label": "5일전",
+          "label": "6일전",
           "date": "2026-11-25",
           "date_short": "11/25 수",
           "close": 153760,
           "prev": null
         },
         {
-          "label": "4일전",
+          "label": "5일전",
           "date": "2026-11-26",
           "date_short": "11/26 목",
           "close": 155660,
           "prev": null
         },
         {
-          "label": "3일전",
+          "label": "4일전",
           "date": "2026-11-27",
           "date_short": "11/27 금",
           "close": 158625,
           "prev": null
         },
         {
-          "label": "2일전",
+          "label": "3일전",
           "date": "2026-11-30",
           "date_short": "11/30 월",
           "close": 158870,
-          "prev": 158625,
-          "change_pct": 0.15445232466509062
+          "prev": null
         },
         {
-          "label": "1일전",
+          "label": "2일전",
           "date": "2026-12-01",
           "date_short": "12/1 화",
           "close": 158430,
@@ -2331,155 +2323,164 @@
           "change_pct": -0.2769560017624473
         },
         {
-          "label": "오늘",
+          "label": "1일전",
           "date": "2026-12-02",
           "date_short": "12/2 수",
-          "close": 160245,
+          "close": 159990,
           "prev": 158430,
-          "change_pct": 1.145616360537777
+          "change_pct": 0.9846619958341223
+        },
+        {
+          "label": "오늘",
+          "date": "2026-12-03",
+          "date_short": "12/3 목",
+          "close": 160615,
+          "prev": 159990,
+          "change_pct": 0.39064941558847427
         }
       ],
       "forecast": [
         {
           "label": "1일후",
-          "date": "2026-12-03",
-          "date_short": "12/3 목",
+          "date": "2026-12-04",
+          "date_short": "12/4 금",
           "horizon_days": 1,
-          "low": 155367,
-          "high": 164733,
-          "center": 159982,
-          "low_pct": -3.0438947747260805,
-          "high_pct": 2.8006462850200338,
-          "center_pct": -0.16438371785064368
+          "low": 155737,
+          "high": 165121,
+          "center": 160360,
+          "low_pct": -3.0373446749321147,
+          "high_pct": 2.8056119520399716,
+          "center_pct": -0.158600184150418
         },
         {
           "label": "2일후",
-          "date": "2026-12-04",
-          "date_short": "12/4 금",
+          "date": "2026-12-07",
+          "date_short": "12/7 월",
           "horizon_days": 2,
-          "low": 153243,
-          "high": 166468,
-          "center": 159719,
-          "low_pct": -4.369622852850327,
-          "high_pct": 3.883397343580549,
-          "center_pct": -0.3284972156343185
+          "low": 153617,
+          "high": 166869,
+          "center": 160106,
+          "low_pct": -4.357240663664814,
+          "high_pct": 3.8940193683987245,
+          "center_pct": -0.3169488281167046
         },
         {
           "label": "3일후",
-          "date": "2026-12-07",
-          "date_short": "12/7 월",
+          "date": "2026-12-08",
+          "date_short": "12/8 화",
           "horizon_days": 3,
-          "low": 151574,
-          "high": 167747,
-          "center": 159456,
-          "low_pct": -5.410800151629133,
-          "high_pct": 4.681868838745143,
-          "center_pct": -0.49234093754887026
+          "low": 151953,
+          "high": 168161,
+          "center": 159852,
+          "low_pct": -5.392783001810416,
+          "high_pct": 4.698317074875827,
+          "center_pct": -0.4750463308420598
         },
         {
           "label": "7일후",
-          "date": "2026-12-11",
-          "date_short": "12/11 금",
+          "date": "2026-12-14",
+          "date_short": "12/14 월",
           "horizon_days": 7,
-          "low": 146607,
-          "high": 171164,
-          "center": 158410,
-          "low_pct": -8.510739207980732,
-          "high_pct": 6.813691760894597,
-          "center_pct": -1.1450269249399596
+          "low": 147009,
+          "high": 171624,
+          "center": 158840,
+          "low_pct": -8.471301514626992,
+          "high_pct": 6.854292274580163,
+          "center_pct": -1.104932886073782
         },
         {
           "label": "1달후",
-          "date": "2027-01-01",
-          "date_short": "1/1 금",
+          "date": "2027-01-04",
+          "date_short": "1/4 월",
           "horizon_days": 22,
-          "low": 134725,
-          "high": 177289,
-          "center": 154549,
-          "low_pct": -15.925502156360519,
-          "high_pct": 10.636354497713123,
-          "center_pct": -3.5546997119812263
+          "low": 135215,
+          "high": 177917,
+          "center": 155103,
+          "low_pct": -15.814485358412284,
+          "high_pct": 10.772441695271382,
+          "center_pct": -3.4317080392239214
         },
         {
           "label": "6개월후",
-          "date": "2027-06-02",
-          "date_short": "6/2 수",
+          "date": "2027-06-03",
+          "date_short": "6/3 목",
           "horizon_days": 130,
-          "low": 92679,
-          "high": 180643,
-          "center": 129390,
-          "low_pct": -42.164403703028405,
-          "high_pct": 12.728987234491532,
-          "center_pct": -19.255042283369068
+          "low": 93605,
+          "high": 182408,
+          "center": 130669,
+          "low_pct": -41.72081774030118,
+          "high_pct": 13.568660777370937,
+          "center_pct": -18.644676385412193
         },
         {
           "label": "1년후",
-          "date": "2027-12-02",
-          "date_short": "12/2 목",
+          "date": "2027-12-03",
+          "date_short": "12/3 금",
           "horizon_days": 261,
-          "low": 65007,
-          "high": 167357,
-          "center": 104304,
-          "low_pct": -59.43285262996011,
-          "high_pct": 4.437912449426025,
-          "center_pct": -34.90969207819654
+          "low": 66160,
+          "high": 170272,
+          "center": 106137,
+          "low_pct": -58.808434410690715,
+          "high_pct": 6.0124647469341905,
+          "center_pct": -33.91808572001202
         }
       ],
       "observations": [
-        "추세: 혼조 (MA5 158,366원 / MA20 160,603원 / MA60 171,459원)",
-        "52주 최고 207,222원 대비 🔵 -22.67%, 최저 153,575원 대비 🔴 +4.34%",
+        "2거래일 연속 상승, 누적 🔴 +1.38%",
+        "추세: 혼조 (MA5 159,306원 / MA20 160,278원 / MA60 171,186원)",
+        "52주 최고 207,222원 대비 🔵 -22.49%, 최저 153,575원 대비 🔴 +4.58%",
         "연율 변동성 23.7% (중간) - 장기 예상(1달 이상) 범위는 폭이 매우 넓어 참고용",
-        "최근 120일 평균 추세 연율 🔵 -41.5% - 미래 중심값은 이 추세 연장 가정"
+        "최근 120일 평균 추세 연율 🔵 -40.0% - 미래 중심값은 이 추세 연장 가정"
       ],
       "realtime": null,
       "news": [
         {
-          "at": "12-02 04:17",
-          "kw": "버크셔해서웨이",
-          "title": "버핏 \"재정적자 5분내 해결하려면 국회의원들을…\" - 조선일보",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNHBIaFBRVi1MbFZwczZJUEthQ3RwQy1iNFJhSXc3RFA1dkRQS1ZZMlYwTlpGNE5NdlJWSzg2OVpJcE9PUTBuVTlacFRHc1FKZm02WHpyMVZndkMxT2FhTWJtX0NPM201YjFhYXNDMUp1aHpEQ1pNRHVRUDJTZ044eTBZV3RGd21xaG5YMy1n?oc=5"
+          "at": "12-03 08:46",
+          "kw": "종전",
+          "title": "공공기관 이전부지 LH 통합매입 추진…수도권 과밀 완화·공공주택 공급 확대 - 에너지데일리",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBSYncwbEphTGVQd1dwUWxQMGlkYVdEZDVlUW1iVGg0Z1I4RHVYY21xYzVPQWhTeXVlY1JvY19TTHpVTGdyQ1hCRUt6OEdNUW5zdW11SGw3a0hSWnlJblVrQjdGODNoUV90S0ptWkduVGZVdw?oc=5"
         },
         {
-          "at": "12-02 04:17",
+          "at": "12-03 08:39",
+          "kw": "테슬라",
+          "title": "테슬라, 차량용 AI4.5 개발 중단…AI5·AI6 저전력 검토 - 뉴시스",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBRU2xWVWpMbGJJejVQWlpoMFlkTTBpWkV5WU1BcmI1d0JPVjJwUWtzUnBtVlFGU0NiT1VCb2lyVE5GdG5RakZhN3ZlcGV4VDVYbEJ3MTF1MVVCa1RwbkdMQdIBeEFVX3lxTE9URnZKcDZYdVR3SGo0WUcwaVVBQkJMeTJ0N3A1Q3FUOFZQUDJva2hvYkhJaTBLb1dXYVdMejVZNUc2UGFyYlFZVnpkNWdnOUdQNGdTTXVlSEZ3SnAzN2FPOV9HcHBkT0ZIclA0VXdNUjFnT2JrcHd1Yg?oc=5"
+        },
+        {
+          "at": "12-03 08:35",
           "kw": "넷플릭스",
-          "title": "넷플릭스 \"K-콘텐츠 이어 K-브랜드와 함께\"…광고 협력 확대 (종합) - 머니투데이",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9nb25ObUJPX1ZNZWpnUk9RNjhjeGZiYWFaOU9iWXVXaGxmWEJiWUZNbGF2TXp3YS1hYVJfOGFoY0s1aVNudGtMeEhlc2JYcEVEdWl6QTh0QnhoMmFNSndkOTh1cTh0T1XSAWxBVV95cUxPSVg4Z20xM2ZFVXBxMEpCQ09jQ2J3XzBUZkZOVFowampfSjZtU2NQYXltVHBtZEFoZzZrYURBTm1sRENRNFoxYTNXZVBNSXRrM3ZMNml4dEx0MVBfX1pTSXpxSFlMOWxDM0Z2NXI?oc=5"
+          "title": "넷플릭스, 12월 영화 라인업 공개…'호프'·'경주기행' 등 4편 - 뉴스핌",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA3dzctaGc2QzdLd0tlX2VQRDRSTGVMWHltLVVsZHJyU1BnR1FEdzZOZDE3OHlVU0R5MkgyVHNtaldhSjVsN0pzdHY1T2ZmYWlGNmRRZGU2SEJORDlG?oc=5"
         },
         {
-          "at": "12-02 04:02",
-          "kw": "연준",
-          "title": "\"연준 워시 의장, 2011년 유럽의 큰 실수 답습 말라\" - 연합인포맥스",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ZWmhtMnhxcTlzSjV5Vmh6UU4yMnZXV3pwcW5TZUI5R3lQMjU5eEhySWJkYzczTlJlOTdVTDB1RUE0bVBaMTBQMWdCOW5VSkc1eFliMkU0d2lrRlZ1NlBTWEZNVWoyNjRiNjk2T2NBN0g?oc=5"
+          "at": "12-03 08:34",
+          "kw": "JP모건",
+          "title": "JP모건·골드만삭스운용 … \"내년 투자 키워드는 분산\" - 매일경제 마켓",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1sNjZmeFRjTExOb2xPT0N1bVlTeTVERGwxcno2bE5RUkMtNmpFeEtUbzVKd3I0cEltenZ1THhkcGlLbk5zbk83dlphNzJ2UnpHekE?oc=5"
         },
         {
-          "at": "12-02 04:00",
-          "kw": "미국 고용",
-          "title": "일자리는 늘었는데 채용은 줄었다…美 고용시장 엇갈린 신호 - 뉴스워커",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ESnhCdnFYWlRTRWp0YnItYTZBZk5ucWVidjgzN3NzN1dDNFpPMzV0YmM5aXA0X3RyT3hwU3JwWHRCSWVuTFU1SmRrcWhGNXlqVVpfRkpJaU1EN0pDOFJRaUpaTWtyX0ZiRHRmOEllYUTSAXRBVV95cUxNdl9DWFU2cEhheFR6U29GN3lGRTFGT2ZyZDdJMjZxUGpubC0yUHpKbHlJOTJuTFJwbUJiNEt1TUJ1SmtSSTg0QVNqR2dfai03UUVEaVVtVlI3R244elhYenRCWHJPV096QV9jX0VoSlZ5Y2pJdw?oc=5"
+          "at": "12-03 08:02",
+          "kw": "유나이티드헬스",
+          "title": "Raymond James, 유나이티드헬스그룹 투자의견 ‘강력 매수’로 상향 - Investing.com 한국어",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBFRXp1NkhsY015Znh3dWJiR2FIaWNTOU9XcmdZR0RyWm5uOTVfcjlqZGJFWkRqcHpRdXkzd2NRLUNraklpRTlDZTZNSmx0cnZwNUlOT01TeWMzSWpYRGlmcDY5NmdrQVZOdjhYTEVTdlE4R1BB?oc=5"
         },
         {
-          "at": "12-02 03:45",
-          "kw": "엑슨모빌",
-          "title": "[미국 특징주] 엑슨모빌, 내년 생산량 10% 확대…하루 500만배럴 - 뉴스핌",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9UX1luOEVXTWpzQTk2aDJpQ1k2X1NnVFh5MUxpZm1tcmowQXQzMF9jczVyYVE5REhYTUhvcVR3UDFTUDRrMnc2VlNFXzlIaVZPLWVHVWZjQ1BweEdu?oc=5"
+          "at": "12-03 07:51",
+          "kw": "테슬라",
+          "title": "테슬라, 핸들 없는 '사이버캡'으로 구글·아마존과 로보택시 '맞짱' - 마켓인",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBjTVd6THBQSDhNeGpBQ3VBb2M5RWZhNC1CcEpvQ0pEY1NmczJWNmpYbEt6UTVuWUdvQU05V1hUYkpTeG45dzdKX1RobGd2bUtweXhYd0t4ZVlRamJrb3hpMUlkUTNZczNVdDlhNVZUaS1FZFk?oc=5"
         },
         {
-          "at": "12-02 03:39",
-          "kw": "아마존",
-          "title": "[미국 특징주] 블랙스톤, 아마존 데이터센터 인수 자금 CMBS로 조달 - 뉴스핌",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBkeTAxRURUNFF6Q0JXUVh3R3hXWnFxaUl3N3dCQmlBUVlMaU1UWmU3OFNZWnJPUDI0Wi1xWko4LUVKNlV0ZVAzRGN4d211cklHWjl1VVBIS1hiTWoz?oc=5"
+          "at": "12-03 07:40",
+          "kw": "환율",
+          "title": "원/달러 환율 장중 1,318원대‥2년 2개월 만에 최저 - MBC 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA2VnQ2eFFLRVo4UGlBTllnLW81ZmxkVmFYZS1ldmVSOUVMTDV1LVhTdzZ1aGVjM1lQS0N1ZG9sRkFGUnc1VjJ1cHlncmRXUF82OFZPT2hLNG9YTzZncEltVHVEelBQRF91bWNXbFJPYkVYTVJs0gF0QVVfeXFMTXNhOGh3ZndpeWpQcmltZGFKMktCWXNfWU0za2N2SWhxSEpOR3ZMUTd2UWVIbnVFNkQxSHltSlJ0VzZ3VVExTUFuemRTQmpqS1RtSU8xNjQ5ZkFFVWw3VTRDRFh6dW0zc3BnRDdRMW8tNmRpeHc?oc=5"
         },
         {
-          "at": "12-02 03:15",
-          "kw": "넷플릭스",
-          "title": "[현장] 2억5000만 시청자 등에 업은 넷플릭스…광고형 요금제 15개국 추가 - 데일리안",
-          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOYTJrTXYwNmhhb0I0ZHNnVUh2ZWVXUDZfSF9ta296MFRoRFl2bHFXU0RfSllLNVdac1YzdndJaXRGVzlnbFVuVVZ6TlNsVUNqUlMtU2Vkckw2dk0zYUZFTUhBX2lBM0dtT3VyQlBHZXRNR01xU2dpZUo5azBFaHVYUkpKQU8wdXV0TkpxNzE5U0ZjMHNSQ0lRWlBGc0xKeTJuX3dTSkpyUzZKQUFySmFMT3dmWUxfZ0V0cUNTMXpBMW5RUVlXT2V5amNSSWc1RThRRTVOMWo5TzlvcjZkM2pyYWRB?oc=5"
-        },
-        {
-          "at": "12-02 03:00",
-          "kw": "월마트",
-          "title": "월마트, 화요일 주가 2% 하락한 이유는? - Benzinga",
-          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPS0d1UFFRSFA5d2VTUDZIeWYwbFFRN2FTNnpOMnNJRERuT0F5dU4yREUyNURhTC1kdGFxSFY5alhKVk9KeGdLOTRwRGt2N2RDdzNoblZmRWtUYkRwTW5ZeXJwclZaVGlXWE02ZWtDSHdkdjVaX3pYWlpLdl9JNS1YejNXdWlfazlWd3RPeU5UMFRHWEtycjFFM3NmVWU5LURvelUwZy1ISnFWUVY4Vng1R0c0a1FDTjdza2FKa3B5dkxhN3ppVm4yVTVsbnJ0aTBnZHRzWFh2UnJ4MlJaVUd4MFptSkt2N3h1SDllSGk5dnYwbGo4TWRkaWlTX0dvOHBISGpkbw?oc=5"
+          "at": "12-03 07:39",
+          "kw": "전쟁",
+          "title": "중국 좋으라고 미군이 호르무즈 작전 했나?…\"최대 수혜국은 중국\" - SBS 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9feWtmRXpqVlZFMUlVNjR0MzkyZzZVQllDbl9yb244YXI2ekRxNHFHbm5uY2R0MlJUbUgxeUk4NDhnYUFfeGdHMlRyTXJyYVpTaUd2VHhKZWVkTVlZUnlaVXNiMm9SLS1qTWc?oc=5"
         }
       ]
     }
